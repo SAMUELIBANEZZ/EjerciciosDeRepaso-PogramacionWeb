@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Ejercicios CSS y Responsive Design</title>
+    <style>
+        /* Estilos generales para el cuerpo de la página */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 
+           EJERCICIO 1: Contenedor Flexbox 
+           Crea una fila de tarjetas distribuidas equitativamente.
+        */
+        .card-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px; /* Espacio entre las tarjetas */
+            width: 100%;
+            max-width: 1000px; /* Limita el ancho en pantallas grandes */
+        }
+
+        /* 
+           EJERCICIO 3: Box Model y Sombras 
+           Aplicamos padding, margin interno, border y box-shadow.
+        */
+        .card {
+            flex: 1; /* Hace que todas las tarjetas ocupen el mismo ancho */
+            padding: 30px; /* Espacio interno (Box Model) */
+            border: 1px solid #e0e0e0; /* Borde (Box Model) */
+            border-radius: 12px; /* Bordes redondeados */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Sombra para profundidad */
+            transition: transform 0.3s ease; /* Efecto suave al pasar el mouse */
+        }
+
+        /* Efecto hover opcional para darle más interactividad */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Colores de fondo diferentes para cada tarjeta (Ejercicio 1) */
+        .card-1 {
+            background-color: #ffeaa7; /* Amarillo pastel */
+        }
+        .card-2 {
+            background-color: #fab1a0; /* Naranja pastel */
+        }
+        .card-3 {
+            background-color: #81ecec; /* Turquesa pastel */
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #2d3436;
+        }
+
+        p {
+            color: #636e72;
+            line-height: 1.5;
+            margin-bottom: 0;
+        }
+
+        /* 
+           EJERCICIO 2: Media Query para Móviles 
+           Si la pantalla es menor a 768px, las tarjetas se apilan verticalmente.
+        */
+        @media (max-width: 768px) {
+            .card-container {
+                flex-direction: column; /* Cambia la dirección del flex de fila a columna */
+            }
+            
+            .card {
+                width: 100%; /* Ocupa el 100% del ancho disponible */
+                box-sizing: border-box; /* Asegura que el padding no desborde el ancho del 100% */
+                margin-bottom: 15px; /* Margen inferior para separar las tarjetas apiladas */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-container">
+        <!-- Tarjeta 1 -->
+        <div class="card card-1">
+            <h2>Diseño UI</h2>
+            <p>El diseño de interfaces de usuario se enfoca en anticipar lo que los usuarios necesitan hacer y asegurar que la interfaz tenga elementos fáciles de acceder.</p>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="card card-2">
+            <h2>Desarrollo Frontend</h2>
+            <p>Es la práctica de convertir datos en una interfaz gráfica, a través del uso de HTML, CSS y JavaScript, para que los usuarios puedan interactuar.</p>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="card card-3">
+            <h2>Responsive Design</h2>
+            <p>Técnica de diseño web que busca la correcta visualización de una misma página en distintos dispositivos, desde ordenadores de escritorio a tablets y móviles.</p>
+        </div>
+    </div>
+
+</body>
+</html>
