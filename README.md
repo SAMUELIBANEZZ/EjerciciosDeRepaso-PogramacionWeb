@@ -1,4 +1,3 @@
-
 # Ejercicios de Repaso - Programación Web 🚀
 
 Este repositorio contiene la solución a un ejercicio práctico diseñado para afianzar los conceptos fundamentales de CSS moderno, específicamente el uso de Flexbox, Box Model y diseño adaptativo (Responsive Design).
@@ -19,3 +18,7 @@ El proyecto consta de una sola página (`index.html`) que cumple con los siguien
 ## 🚀 Cómo verlo
 
 Dado que es un archivo estático, simplemente puedes clonar este repositorio y abrir el archivo `index.html` en cualquier navegador web, o visitarlo a través del enlace de GitHub Pages si está activado.
+
+O ingresa al siguiente link:
+
+[samuelibanezz.github.io/EjerciciosDeRepaso-PogramacionWeb](https://samuelibanezz.github.io/EjerciciosDeRepaso-PogramacionWeb/)
